@@ -23,10 +23,10 @@ info:
     | `SI010` | Supply Already Registered | The supply has already been registered |
     | `SI999` | Generic error | Unexpected error |
 servers:
-  - url: "https://mxp-public-selfnet-indoor-app-api.dev.icadsistemi.com/v1"
-    description: development
-  - url: "https://mxp-public-selfnet-indoor-app-api.prod.icadsistemi.com/v1"
-    description: production
+  - url: 'https://mxp-public-selfnet-indoor-app-api.dev.icadsistemi.com/v1'
+    description: Development
+  - url: 'https://mxp-public-selfnet-indoor-app-api.prod.icadsistemi.com/v1'
+    description: Production
 paths:
   /closures:
     get:
