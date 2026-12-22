@@ -990,26 +990,14 @@ components:
             password_installer:
               type: string
         payment_modes:
-          type: object
-          properties:
-            recharges:
-              type: array
-              items:
-                type: object
-                properties:
-                  id:
-                    type: integer
-                  name:
-                    type: string
-            data_collection:
-              type: array
-              items:
-                type: object
-                properties:
-                  id:
-                    type: integer
-                  name:
-                    type: string
+          type: array
+          items:
+            type: object
+            properties:
+              id:
+                type: integer
+              name:
+                type: string
         supplier:
           type: object
           properties:
