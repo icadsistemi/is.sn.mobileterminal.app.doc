@@ -1207,6 +1207,12 @@ components:
         stan:
           type: integer
           description: Stan of the transaction. It is returned as is in the response
+        payment_mode_id:
+          type: integer
+          description: Payment mode id. Should be populated when the fuel coupon doesn't cover the whole amount
+        remaining_amount:
+          type: number
+          description: The amount not coverd by the fuel coupon
       required:
         - transaction_code
     Products:
